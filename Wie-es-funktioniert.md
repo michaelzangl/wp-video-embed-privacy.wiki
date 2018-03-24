@@ -1,8 +1,8 @@
 # Installation
 
 Du hast zwei Möglichkeiten
-(1) empfohlen - Schau unter [releases](https://github.com/michaelzangl/wp-video-embed-privacy/releases), lade die neueste video-embed-privacy.zip runter, wähle in Wordpress "Plugins" → "Installieren" → "Plugin hochladen", wähle die ZIP-Datei
-(2) Installiere das [video-embed-privacy](https://wordpress.org/plugins/video-embed-privacy/) Plugin von der Wordpress-Seite. Updates für das offizielle WP-Verzeichnis sind sehr aufwendig, das werde ich nicht wegen jeder Kleinigkeit machen. Aber sie funktioniert auch ;-)
+1. empfohlen - Schau unter [releases](https://github.com/michaelzangl/wp-video-embed-privacy/releases), lade die neueste video-embed-privacy.zip runter, wähle in Wordpress "Plugins" → "Installieren" → "Plugin hochladen", wähle die ZIP-Datei
+2. Installiere das [video-embed-privacy](https://wordpress.org/plugins/video-embed-privacy/) Plugin von der Wordpress-Seite. Updates für das offizielle WP-Verzeichnis sind sehr aufwendig, das werde ich nicht wegen jeder Kleinigkeit machen. Aber sie funktioniert auch ;-)
 
 # Settings
 
