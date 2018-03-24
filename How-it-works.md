@@ -1,8 +1,8 @@
 # Installation
 
 You have two options:
-(1) recommended - Go to [releases](https://github.com/michaelzangl/wp-video-embed-privacy/releases), download video-embed-privacy.zip, upload it in your wordpress installation as plugin
-(2) Install the [video-embed-privacy](https://wordpress.org/plugins/video-embed-privacy/) plugin from Wordpress - It receives updates, but may not be as up to date as github, since the WP update process is relatively complicated and I don't have the time to do this for every minor change.
+1. recommended - Go to [releases](https://github.com/michaelzangl/wp-video-embed-privacy/releases), download video-embed-privacy.zip, upload it in your wordpress installation as plugin
+2. Install the [video-embed-privacy](https://wordpress.org/plugins/video-embed-privacy/) plugin from Wordpress - It receives updates, but may not be as up to date as github, since the WP update process is relatively complicated and I don't have the time to do this for every minor change.
 
 # Settings
 
